@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaurav Web Designs | Premium Websites</title>
+<meta name="description" content="Gaurav Web Designs creates professional, modern and responsive websites for businesses.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#080808;color:#fff;
+ line-height:1.6;
+}
+:root{--gold:#d6ad55;--dark:#080808}
+header{
+ position:sticky;top:0;z-index:10;
+ background:#101010ee;
+ border-bottom:1px solid #302717;
+ padding:16px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:15px;
+}
+.logo{font-size:21px;font-weight:bold;color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:570px;padding:100px 8%;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;
+ background:radial-gradient(ellipse at top,#493619 0%,#17120a 35%,#080808 75%);
+}
+.tag{color:var(--gold);letter-spacing:4px;font-size:13px}
+.hero h1{font-size:clamp(38px,8vw,70px);line-height:1.15;margin:22px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#bbb;max-width:620px;margin-bottom:30px}
+.btn{
+ display:inline-block;padding:13px 25px;
+ background:var(--gold);color:#111;
+ border-radius:5px;text-decoration:none;
+ font-weight:bold;margin:5px;
+}
+.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:var(--gold);letter-spacing:3px}
+.heading h2{font-size:34px;margin-top:8px}
+.heading p{color:#aaa}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:#141414;border:1px solid #332b1b;
+ padding:27px;border-radius:12px;
+ transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.card .emoji{font-size:35px}
+.card h3{color:var(--gold);margin:12px 0}
+.card p{color:#aaa;font-size:14px}
+.about{
+ background:#101010;
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:35px;align-items:center;
+}
+.about h2{font-size:35px;margin:15px 0}
+.about p{color:#aaa;margin:12px 0}
+.about-box{
+ border:1px solid var(--gold);border-radius:15px;
+ padding:35px;text-align:center;
+ background:linear-gradient(140deg,#28200f,#111);
+}
+.about-box strong{font-size:55px;color:var(--gold)}
+.project{overflow:hidden;padding:0}
+.project .project-info{padding:22px}
+.project a{color:var(--gold);text-decoration:none}
+.price{font-size:32px;color:var(--gold);margin:12px 0}
+.contact{
+ background:linear-gradient(130deg,#211a0d,#080808);
+ text-align:center;
+}
+.contact p{color:#bbb;margin:15px auto 25px;max-width:550px}
+footer{
+ padding:25px;text-align:center;
+ border-top:1px solid #332b1b;color:#888;
+}
+footer span{color:var(--gold)}
+@media(max-width:650px){
+ header{flex-direction:column}
+ nav{justify-content:center;gap:13px}
+ .about{grid-template-columns:1fr}
+ section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">✦ GAURAV WEB DESIGNS</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div class="tag">WELCOME TO GAURAV WEB DESIGNS</div>
+ <h1>We Build <span>Beautiful</span><br>Websites For You.</h1>
+ <p>We create modern, stylish and professional websites to help your business grow online.</p>
+ <div>
+  <a class="btn" href="#contact">Get Your Website</a>
+  <a class="btn outline" href="#projects">View Our Work</a>
+ </div>
+</div>
+
+<section id="about" class="about">
+ <div>
+  <div class="tag">ABOUT US</div>
+  <h2>We Turn Your Ideas Into Reality.</h2>
+  <p>Gaurav Web Designs helps small businesses, cafes, hotels and creators build their online presence.</p>
+  <p>Our goal is to make attractive, mobile-friendly and easy-to-use websites.</p>
+  <a class="btn" href="#contact">Let's Work Together</a>
+ </div>
+ <div class="about-box">
+  <strong>GWD</strong>
+  <h3>Creative Web Solutions</h3>
+  <p>Design • Creativity • Quality</p>
+ </div>
+</section>
+
+<section id="services">
+ <div class="heading">
+  <small>WHAT WE DO</small>
+  <h2>Our Services</h2>
+  <p>Solutions for your business</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🌐</div>
+   <h3>Business Website</h3>
+   <p>Professional websites for shops and small businesses.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">☕</div>
+   <h3>Cafe & Hotel Website</h3>
+   <p>Beautiful cafe websites with menu and contact details.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🛍️</div>
+   <h3>Shopping Website</h3>
+   <p>Modern product showcase and online business pages.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">📱</div>
+   <h3>Mobile Responsive</h3>
+   <p>Websites designed to work on mobile, tablet and desktop.</p>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="heading">
+  <small>OUR PORTFOLIO</small>
+  <h2>Demo Projects</h2>
+  <p>Explore our website design concepts</p>
+ </div>
+ <div class="cards">
+  <div class="card project">
+   <div style="height:150px;background:linear-gradient(135deg,#67421e,#17110a);display:grid;place-items:center;font-size:55px">☕</div>
+   <div class="project-info">
+    <h3>Cafe Aroma</h3>
+    <p>Premium cafe website concept.</p>
+   </div>
+  </div>
+  <div class="card project">
+   <div style="height:150px;background:linear-gradient(135deg,#253d54,#101820);display:grid;place-items:center;font-size:55px">🍔</div>
+   <div class="project-info">
+    <h3>FoodExpress</h3>
+    <p>Online food delivery website concept.</p>
+   </div>
+  </div>
+  <div class="card project">
+   <div style="height:150px;background:linear-gradient(135deg,#51316c,#17101e);display:grid;place-items:center;font-size:55px">💪</div>
+   <div class="project-info">
+    <h3>Elite Fitness</h3>
+    <p>Modern fitness website concept.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="heading">
+  <small>OUR PRICING</small>
+  <h2>Affordable Plans</h2>
+  <p>Contact us for a custom quotation</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <h3>Basic Website</h3>
+   <div class="price">₹999*</div>
+   <p>Simple business website</p>
+   <p>Mobile-friendly layout</p>
+   <p>Contact section</p>
+   <a class="btn" href="#contact">Enquire Now</a>
+  </div>
+  <div class="card">
+   <h3>Professional</h3>
+   <div class="price">₹1999*</div>
+   <p>Multiple website sections</p>
+   <p>Premium design</p>
+   <p>WhatsApp contact</p>
+   <a class="btn" href="#contact">Enquire Now</a>
+  </div>
+  <div class="card">
+   <h3>Custom Website</h3>
+   <div class="price">Let's Talk</div>
+   <p>Custom design and features</p>
+   <p>Business-specific layout</p>
+   <p>Custom quotation</p>
+   <a class="btn" href="#contact">Enquire Now</a>
+  </div>
+ </div>
+ <p style="text-align:center;color:#888;font-size:12px;margin-top:20px">*Starting prices are illustrative. Final price depends on project requirements, hosting and domain.</p>
+</section>
+
+<section id="contact" class="contact">
+ <div class="tag">LET'S CONNECT</div>
+ <h2 style="font-size:35px;margin:15px">Have a Project in Mind?</h2>
+ <p>Let's build a beautiful website for your business. Contact us today!</p>
+ <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hello%20Gaurav%2C%20I%20need%20a%20website">Chat on WhatsApp</a>
+ <p>Email: Add your email address here</p>
+</section>
+
+<footer>
+ <p>© 2026 <span>Gaurav Web Designs</span>. All Rights Reserved.</p>
+ <p>Designed with creativity ✦</p>
+</footer>
+
+</body>
+</html>
